@@ -51,3 +51,20 @@
 #completeLesson:disabled{opacity:.7;cursor:default}
 @media(max-width:850px){.lesson-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.learning{padding-top:65px;padding-bottom:70px}.learning-toolbar{align-items:flex-start}.learning-progress{width:100%}.lesson-grid{grid-template-columns:1fr}.lesson-card{min-height:135px}.reader-visual{min-height:120px}.reader-visual span{font-size:40px}.reader-visual strong{font-size:17px}}
+
+
+/* Supabase account controls */
+.account-actions{display:flex;align-items:center;gap:10px}
+.account-actions .header-cta{border:0;cursor:pointer}
+.account-logout{border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;padding:12px 16px;border-radius:999px;cursor:pointer;font:inherit}
+.auth-dialog{width:min(92vw,460px);border:0;border-radius:22px;padding:0;box-shadow:0 24px 80px rgba(0,0,0,.28)}
+.auth-dialog::backdrop{background:rgba(5,25,20,.68);backdrop-filter:blur(5px)}
+.auth-form{position:relative;display:grid;gap:14px;padding:34px;color:#183b31}
+.auth-form h2{font-family:Georgia,serif;font-size:2rem;margin:0}
+.auth-form>p{margin:0;color:#65756e;line-height:1.6}
+.auth-form label{display:grid;gap:7px;font-size:.9rem;font-weight:700}
+.auth-form input{width:100%;padding:13px 14px;border:1px solid #d7e0d9;border-radius:10px;font:inherit}
+.auth-close{position:absolute;right:20px;top:16px;border:0;background:transparent;font-size:1.8rem;cursor:pointer;color:#52665d}
+.auth-switch{border:0;background:transparent;color:#0d6a4d;text-decoration:underline;cursor:pointer;padding:8px}
+.auth-message{min-height:20px;font-size:.9rem}
+@media(max-width:760px){.account-actions{gap:6px}.account-actions .header-cta{padding:10px 12px}.account-logout{padding:10px 12px}}
