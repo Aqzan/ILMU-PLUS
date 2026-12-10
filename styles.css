@@ -96,3 +96,23 @@ body.reading-mode .reader-section p{font-size:15px;line-height:1.95;color:#43564
 body.reading-mode .reader-reference{max-width:760px;margin:30px auto;padding:24px;background:#eeefe5;border-radius:14px;line-height:1.8}
 body.reading-mode #completeLesson{display:block;margin:28px auto 0;min-width:min(100%,320px)}
 @media(max-width:600px){body.reading-mode .lesson-reader{padding:22px 18px 42px}body.reading-mode .reader-back{margin-bottom:28px}body.reading-mode .reader-section p{font-size:14px}}
+
+/* Dedicated standalone lesson page */
+.lesson-page{background:#f7f5ee;min-height:100vh}
+.lesson-topbar{height:76px;padding:0 max(6vw,22px);display:flex;align-items:center;justify-content:space-between;background:#fffdf7;border-bottom:1px solid #e5e3d8}
+.lesson-home-link{font-size:13px;color:#17634d}
+.lesson-main{width:min(100% - 40px,850px);margin:0 auto;padding:42px 0 90px}
+.lesson-main .reader-back{display:inline-flex;margin-bottom:34px}
+.lesson-main .reader-meta{font-size:11px;letter-spacing:1.6px;color:#78847c}
+.lesson-main h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(36px,6vw,58px);font-weight:500;line-height:1.12;color:#173d31;margin:16px 0}
+.lesson-main .reader-objective{font-size:16px;line-height:1.8;color:#637269;max-width:760px}
+.lesson-main .reader-visual{min-height:150px;margin:34px 0;border-radius:18px}
+.lesson-main .reader-body{max-width:760px;margin:0 auto}
+.lesson-main .reader-section{padding:28px 0;border-bottom:1px solid #dedfd5}
+.lesson-main .reader-section h2{font-size:19px;color:#174b39;margin:0 0 12px;font-weight:600}
+.lesson-main .reader-section p{font-size:16px;line-height:2;color:#43564b;margin:0}
+.lesson-main .reader-reference{max-width:760px;margin:32px auto;padding:25px;background:#eeefe5;border-radius:14px;line-height:1.8}
+.lesson-main #completeLesson{display:block;margin:30px auto 0;min-width:min(100%,340px);cursor:pointer}
+.lesson-main #completeLesson:disabled{opacity:.7;cursor:default}
+.lesson-status{text-align:center;color:#17634d;font-size:13px}
+@media(max-width:600px){.lesson-topbar{height:66px}.lesson-main{width:calc(100% - 36px);padding-top:28px}.lesson-main .reader-section p{font-size:15px}}
