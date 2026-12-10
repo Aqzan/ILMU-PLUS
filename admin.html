@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0d4b3b"><title>Pengurusan Kandungan — ILMU+</title><link rel="stylesheet" href="./admin.css"></head>
+<body>
+<aside class="sidebar"><a class="brand" href="./index.html"><span class="brand-mark">إ</span><span>ILMU<span>+</span><small>PENGURUSAN KANDUNGAN</small></span></a><div class="side-label">RUANG KERJA</div><a class="side-link active" href="#dashboard">▦ <span>Dashboard</span></a><a class="side-link" href="#editor">✎ <span>Editor pelajaran</span></a><a class="side-link" href="#library">▤ <span>Senarai kandungan</span></a><div class="sidebar-bottom"><span class="status-dot"></span> Mod demo tempatan <a href="./index.html">← Lihat portal</a></div></aside>
+<main class="main">
+<header class="topbar"><div><span class="crumb">ILMU+ / PENGURUSAN</span><h1>Pengurusan kandungan</h1></div><div class="top-actions"><span class="demo-pill">DEMO · LOCAL ONLY</span><button class="btn btn-outline" id="exportBtn">↓ Eksport JSON</button></div></header>
+<div class="notice"><strong>Perhatian:</strong> Ini prototaip pengurusan kandungan. Perubahan disimpan dalam pelayar ini sahaja dan belum diterbitkan kepada pelawat. Jangan masukkan maklumat sulit. Akses admin sebenar memerlukan Supabase Auth dan polisi database.</div>
+<section id="dashboard" class="stats">
+<article class="stat"><span>JUMLAH DRAF</span><strong id="draftCount">0</strong><small>Rekod dalam pelayar ini</small></article>
+<article class="stat"><span>MENUNGGU SEMAKAN</span><strong id="reviewCount">0</strong><small>Perlu semakan kandungan</small></article>
+<article class="stat"><span>DITANDA SEDIA</span><strong id="readyCount">0</strong><small>Belum diterbitkan</small></article>
+</section>
+<section class="workspace">
+<div class="panel editor-panel" id="editor"><div class="panel-heading"><div><span class="eyebrow">EDITOR PELAJARAN</span><h2 id="formHeading">Tambah pelajaran baharu</h2></div><span class="step-icon">✎</span></div>
+<form id="lessonForm">
+<input type="hidden" id="lessonId">
+<label>Kategori<select id="category" required><option value="Akidah">Akidah</option><option value="Fiqh">Fiqh</option><option value="Sirah">Sirah</option><option value="Akhlak">Akhlak</option><option value="Al-Quran">Al-Quran</option><option value="Doa & Zikir">Doa & Zikir</option></select></label>
+<label>Tajuk pelajaran<input id="title" maxlength="120" required placeholder="Contoh: Memahami sifat amanah"></label>
+<label>Ringkasan<textarea id="summary" rows="2" maxlength="240" required placeholder="Penerangan ringkas untuk kad pelajaran"></textarea></label>
+<label>Nota pembelajaran<textarea id="body" rows="7" required placeholder="Tulis nota dengan bahasa yang sesuai untuk remaja..."></textarea></label>
+<label>Rujukan<textarea id="references" rows="3" placeholder="Satu rujukan bagi setiap baris. Sertakan surah/ayat atau sumber hadis."></textarea></label>
+<div class="form-row"><label>Status semakan<select id="status"><option value="review">Menunggu semakan</option><option value="ready">Sedia untuk semakan akhir</option></select></label><label>Masa bacaan (minit)<input id="minutes" type="number" min="1" max="60" value="5"></label></div>
+<div class="form-actions"><button class="btn btn-primary" type="submit" id="saveBtn">Simpan draf</button><button class="btn btn-outline" type="button" id="resetBtn">Kosongkan</button></div>
+<p class="form-hint">Nota agama perlu disemak oleh individu berkelayakan sebelum diterbitkan. Status “Sedia” bukan pengesahan agama.</p>
+</form></div>
+<div class="panel library-panel" id="library"><div class="panel-heading"><div><span class="eyebrow">PUSAT KANDUNGAN</span><h2>Senarai pelajaran</h2></div><label class="search"><span>⌕</span><input id="searchInput" placeholder="Cari pelajaran..."></label></div>
+<div class="table-wrap"><table><thead><tr><th>PELAJARAN</th><th>KATEGORI</th><th>STATUS</th><th>TINDAKAN</th></tr></thead><tbody id="lessonRows"><tr><td colspan="4" class="empty">Belum ada draf. Tambah pelajaran pertama.</td></tr></tbody></table></div>
+<div class="library-footer"><span id="recordCount">0 rekod</span><button class="btn btn-outline btn-small" id="importBtn">↑ Import JSON</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
+</div></section>
+<footer>ILMU+ · Pengurusan Kandungan <span>Prototaip tempatan · Bukan sistem admin production</span></footer>
+</main><script src="./admin.js"></script></body></html>
