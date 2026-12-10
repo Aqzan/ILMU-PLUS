@@ -1,0 +1,14 @@
+{
+  "name": "ILMU+ — Portal Ilmu Islam",
+  "short_name": "ILMU+",
+  "description": "Portal pendidikan Islam interaktif untuk remaja.",
+  "lang": "ms-MY",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3e9",
+  "theme_color": "#0d4b3b",
+  "icons": [
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
