@@ -68,3 +68,7 @@
 .auth-switch{border:0;background:transparent;color:#0d6a4d;text-decoration:underline;cursor:pointer;padding:8px}
 .auth-message{min-height:20px;font-size:.9rem}
 @media(max-width:760px){.account-actions{gap:6px}.account-actions .header-cta{padding:10px 12px}.account-logout{padding:10px 12px}}
+
+
+/* Ensure the native hidden attribute wins over component display rules. */
+[hidden]{display:none!important}
