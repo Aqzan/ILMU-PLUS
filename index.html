@@ -20,7 +20,7 @@
     <nav id="mainNav" aria-label="Navigasi utama">
       <a href="#jelajah">Jelajah Ilmu</a><a href="#hari-ini">Hari Ini</a><a href="#arena">Arena Ilmu</a><a href="#tentang">Tentang</a>
     </nav>
-    <a class="header-cta" href="#jelajah">Mula belajar <span>↗</span></a>
+    <div class="account-actions"><button class="header-cta" id="accountButton" type="button">Log masuk</button><button class="account-logout" id="logoutButton" type="button" hidden>Log keluar</button></div>
   </header>
 
   <main id="home">
@@ -94,7 +94,20 @@
     <section class="closing section-wrap"><div class="closing-mark">✦</div><div class="eyebrow dark-eyebrow">TERUSKAN PERJALANAN</div><h2>Jadikan ilmu<br/>sebahagian daripada <em>hidup.</em></h2><p>Teruskan meneroka, bertanya dan memperbaiki diri. Setiap langkah yang baik bermula dengan niat yang baik.</p><a class="button button-green" href="#jelajah">Jelajah ILMU+ <span>↗</span></a></section>
   </main>
 
+  <dialog id="authDialog" class="auth-dialog">
+    <form id="authForm" class="auth-form">
+      <button class="auth-close" id="authClose" type="button" aria-label="Tutup">×</button>
+      <div class="eyebrow dark-eyebrow">AKAUN ILMU+</div><h2 id="authTitle">Log masuk</h2>
+      <p id="authHint">Log masuk untuk menyimpan kemajuan pembelajaran pada semua peranti.</p>
+      <label id="nameField" hidden>Nama paparan<input id="authName" type="text" autocomplete="name" maxlength="80"></label>
+      <label>E-mel<input id="authEmail" type="email" autocomplete="email" required></label>
+      <label>Kata laluan<input id="authPassword" type="password" autocomplete="current-password" minlength="8" required></label>
+      <p id="authMessage" class="auth-message" aria-live="polite"></p>
+      <button class="button button-green" id="authSubmit" type="submit">Log masuk</button>
+      <button class="auth-switch" id="authSwitch" type="button">Belum ada akaun? Daftar</button>
+    </form>
+  </dialog>
   <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">إ</span><span>ILMU<span class="brand-plus">+</span><small>PORTAL ILMU ISLAM</small></span></a><div>Kenali Islam. Fahami Ilmu. Amalkan Dalam Kehidupan.</div><span><a href="./admin.html" style="color:inherit">Ruang Pengurusan</a> · © <span id="year"></span> ILMU+. Dibina untuk perjalanan ilmu.</span></footer>
-  <script src="./app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>\n  <script src="./supabase-client.js"></script>\n  <script src="./auth.js"></script>\n  <script src="./app.js"></script>
 </body>
 </html>
