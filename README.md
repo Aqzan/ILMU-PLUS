@@ -9,8 +9,9 @@ Portal pendidikan Islam interaktif untuk remaja berusia 13–19 tahun.
 
 ## Teknologi semasa
 - HTML, CSS dan JavaScript vanilla.
-- localStorage untuk kemajuan tanpa akaun dan draf admin demo.
-- Supabase SQL schema disediakan tetapi belum disambungkan kepada projek.
+- localStorage untuk kemajuan pelawat tanpa akaun dan draf admin demo.
+- Supabase Auth untuk daftar/log masuk serta penyegerakan kemajuan akaun (aktif selepas SQL schema dijalankan).
+- `supabase-client.js` mengandungi Project URL dan publishable key; key ini memang untuk frontend, tetapi semua akses data tetap mesti dikawal oleh RLS.
 - PWA manifest asas.
 
 ## Jalankan
@@ -20,13 +21,14 @@ Buka `index.html` atau gunakan Live Server. Pengurusan kandungan demo berada di 
 `admin.html` bukan sistem admin production. Draf disimpan hanya dalam localStorage pelayar semasa. Sesiapa yang membuka halaman boleh menggunakannya; perubahan tidak diterbitkan kepada semua pelawat. Eksport/import JSON disediakan untuk memindahkan draf.
 
 ## Supabase
-1. Cipta projek Supabase.
-2. Jalankan `supabase/schema.sql` dalam SQL Editor.
-3. Daftarkan akaun admin yang dipercayai.
-4. Jalankan arahan bootstrap admin di hujung SQL menggunakan e-mel admin sebenar.
-5. Sambungkan frontend melalui Supabase Auth dan anon/publishable key sahaja.
-6. Jangan sekali-kali letakkan service_role key di frontend.
-7. Untuk kuiz, gunakan Edge Function untuk menghantar pilihan jawapan tanpa mendedahkan medan `is_correct`, kemudian sahkan jawapan di server.
+1. Projek Supabase disambungkan dalam `supabase-client.js` menggunakan Project URL dan publishable key.
+2. Buka Supabase Dashboard → SQL Editor → New query.
+3. Salin keseluruhan kandungan `supabase/schema.sql` dari repo ini, tampal ke SQL Editor dan klik Run.
+4. Daftar akaun melalui butang **Log masuk** di portal. Jika pengesahan e-mel diaktifkan, sahkan e-mel sebelum log masuk.
+5. Kemajuan pelajaran akaun akan disegerakkan ke jadual `lesson_progress`; pelawat tanpa akaun masih menggunakan localStorage.
+6. Admin dashboard masih prototaip localStorage dan BELUM disambungkan ke Supabase Auth/database. Jangan gunakan untuk operasi admin sebenar.
+7. Jangan sekali-kali letakkan Secret Key / service_role key di frontend.
+8. Untuk kuiz, gunakan Edge Function untuk menghantar pilihan jawapan tanpa mendedahkan medan `is_correct`, kemudian sahkan jawapan di server.
 
 ## Deploy
 Boleh deploy sebagai laman statik ke Cloudflare Pages atau GitHub Pages. Build command kosong; output directory root.
