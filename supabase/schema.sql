@@ -82,9 +82,9 @@ create table if not exists public.quiz_options (
 
 create table if not exists public.lesson_progress (
   user_id uuid not null references auth.users(id) on delete cascade,
-  lesson_id uuid not null references public.lessons(id) on delete cascade,
+  lesson_key text not null,
   completed_at timestamptz not null default now(),
-  primary key(user_id, lesson_id)
+  primary key(user_id, lesson_key)
 );
 create table if not exists public.quiz_attempts (
   id uuid primary key default gen_random_uuid(),
@@ -165,3 +165,11 @@ create policy "Users manage own bookmarks" on public.bookmarks for all to authen
 -- insert into private.admin_users(user_id)
 -- select id from auth.users where email = 'YOUR_ADMIN_EMAIL';
 -- Never place a service_role key in browser JavaScript.
+
+
+-- Explicit Data API grants. RLS remains the row-level security boundary.
+grant select on public.modules, public.lessons to anon, authenticated;
+grant insert, update, delete on public.modules, public.lessons to authenticated;
+grant select, update on public.profiles to authenticated;
+grant select, insert, update, delete on public.lesson_progress, public.quiz_attempts, public.bookmarks to authenticated;
+grant select, insert, update, delete on public.quiz_questions, public.quiz_options to authenticated;
