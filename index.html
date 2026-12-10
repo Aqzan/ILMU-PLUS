@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d4b3b" />
+  <meta name="description" content="ILMU+ — portal pendidikan Islam interaktif untuk remaja. Kenali Islam, fahami ilmu, amalkan dalam kehidupan." />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>ILMU+ — Kenali Islam, Fahami Ilmu</title>
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> Ruang belajar Islam yang dekat dengan kehidupan remaja</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ILMU+ halaman utama">
+      <span class="brand-mark">إ</span><span>ILMU<span class="brand-plus">+</span><small>PORTAL ILMU ISLAM</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Navigasi utama">
+      <a href="#jelajah">Jelajah Ilmu</a><a href="#hari-ini">Hari Ini</a><a href="#arena">Arena Ilmu</a><a href="#tentang">Tentang</a>
+    </nav>
+    <a class="header-cta" href="#jelajah">Mula belajar <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-pattern"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> BELAJAR • FAHAM • AMAL</div>
+        <h1>Ilmu yang baik,<br/><em>menerangi</em> perjalanan.</h1>
+        <p>Terokai Islam melalui cerita, visual dan aktiviti interaktif. Belajar sedikit demi sedikit, dengan cara yang lebih dekat dengan kehidupan harian.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#jelajah">Terokai ilmu <span>→</span></a><a class="text-link" href="#hari-ini">Lihat pembelajaran hari ini <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-icon">✧</span><span><strong>Belajar mengikut rentak sendiri</strong><small>Terbuka untuk semua. Akaun hanya diperlukan untuk menyimpan kemajuan.</small></span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi buku dan seni bina Islam">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+        <div class="arch">
+          <div class="arch-inner"><div class="moon">☾</div><div class="arch-star">✦</div><div class="book"><div class="book-page left-page"></div><div class="book-page right-page"></div><div class="book-spine"></div></div></div>
+        </div>
+        <div class="floating-card card-ayah"><span>وَقُل رَّبِّ زِدْنِي عِلْمًا</span><small>“Wahai Tuhanku, tambahkanlah ilmuku.”</small><b>Surah Taha · 20:114</b></div>
+        <div class="floating-card card-level"><span class="level-icon">✧</span><span><b>Ilmu bermula</b><small>Satu langkah setiap hari</small></span></div>
+        <div class="art-caption">RUANG UNTUK TUMBUH DENGAN ILMU</div>
+      </div>
+      <div class="hero-bottom"><span>01 / PERMULAAN</span><span>SCROLL UNTUK JELAJAH <b>↓</b></span></div>
+    </section>
+
+    <section class="welcome section-wrap" id="tentang">
+      <div><div class="eyebrow dark-eyebrow">ASSALAMUALAIKUM</div><h2>Perjalanan ilmu<br/>bermula dengan <em>ingin tahu.</em></h2></div>
+      <p>ILMU+ ialah ruang pembelajaran Islam untuk remaja berusia 13 hingga 19 tahun. Kandungan disusun supaya mudah diterokai — daripada asas keimanan hingga panduan menghadapi situasi kehidupan sebenar.</p>
+    </section>
+
+    <section class="explore section-wrap" id="jelajah">
+      <div class="section-heading"><div><div class="eyebrow dark-eyebrow">PERPUSTAKAAN ILMU</div><h2>Jelajah bidang <em>ilmu.</em></h2></div><p>Pilih topik yang ingin dipelajari. Setiap perjalanan bermula dengan satu persoalan.</p></div>
+      <div class="module-grid" id="moduleGrid">
+        <a class="module-card module-aqidah" href="#hari-ini"><div class="module-top"><span>01 / ASAS KEIMANAN</span><span class="module-arrow">↗</span></div><div class="module-visual visual-aqidah"><div class="sun-disc"></div><div class="crescent">☾</div><span class="visual-spark s1">✦</span><span class="visual-spark s2">✧</span></div><div class="module-info"><div><h3>Akidah</h3><p>Mengenal asas keimanan dan perkara yang diyakini.</p></div><span class="module-count">04 topik</span></div></a>
+        <a class="module-card module-fiqh" href="#hari-ini"><div class="module-top"><span>02 / PANDUAN HIDUP</span><span class="module-arrow">↗</span></div><div class="module-visual visual-fiqh"><div class="mihrab"><span>۞</span></div><div class="water-drop">✧</div></div><div class="module-info"><div><h3>Fiqh</h3><p>Memahami ibadah dan panduan hukum dalam kehidupan.</p></div><span class="module-count">06 topik</span></div></a>
+        <a class="module-card module-sirah" href="#hari-ini"><div class="module-top"><span>03 / SEJARAH ISLAM</span><span class="module-arrow">↗</span></div><div class="module-visual visual-sirah"><div class="horizon"></div><div class="desert-dome"></div><span class="visual-star">✦</span></div><div class="module-info"><div><h3>Sirah</h3><p>Menyusuri kisah Rasul, sahabat dan tokoh Islam.</p></div><span class="module-count">05 topik</span></div></a>
+        <a class="module-card module-akhlak" href="#hari-ini"><div class="module-top"><span>04 / PERIBADI MULIA</span><span class="module-arrow">↗</span></div><div class="module-visual visual-akhlak"><div class="flower flower-one">✿</div><div class="flower flower-two">✿</div><div class="heart">♡</div></div><div class="module-info"><div><h3>Akhlak</h3><p>Membina adab, empati dan hubungan yang baik.</p></div><span class="module-count">05 topik</span></div></a>
+        <a class="module-card module-quran" href="#hari-ini"><div class="module-top"><span>05 / KALAM ALLAH</span><span class="module-arrow">↗</span></div><div class="module-visual visual-quran"><div class="quran-book"><span>۞</span></div><span class="quran-glow"></span></div><div class="module-info"><div><h3>Al-Quran</h3><p>Mengenali surah, tajwid dan pengajaran ayat.</p></div><span class="module-count">04 topik</span></div></a>
+        <a class="module-card module-doa" href="#hari-ini"><div class="module-top"><span>06 / AMALAN HARIAN</span><span class="module-arrow">↗</span></div><div class="module-visual visual-doa"><div class="hands">♧</div><div class="doa-ring"></div><span class="visual-spark s3">✧</span></div><div class="module-info"><div><h3>Doa &amp; Zikir</h3><p>Menghayati doa dan zikir dalam kehidupan harian.</p></div><span class="module-count">04 topik</span></div></a>
+      </div>
+    </section>
+
+    <section class="daily-section" id="hari-ini">
+      <div class="daily-inner">
+        <div class="daily-copy"><div class="eyebrow light-eyebrow"><span></span> SATU ILMU HARI INI</div><h2>Ilmu kecil,<br/><em>makna besar.</em></h2><p>Mulakan dengan satu pengajaran ringkas yang boleh dibawa ke dalam kehidupan seharian.</p><a class="button button-cream" href="#lesson">Baca pengajaran <span>→</span></a></div>
+        <article class="daily-card" id="lesson"><div class="daily-card-top"><span>AKHLAK · REFLEKSI</span><span>✦ 3 MIN BACA</span></div><div class="daily-quote-mark">“</div><h3>Berbuat baik bukan hanya kepada orang yang kita kenal.</h3><p>Dalam Islam, ihsan mengajar kita melakukan kebaikan dengan sebaik-baiknya. Ia boleh bermula daripada perkara sederhana: bercakap dengan lembut, membantu tanpa diminta dan menjaga hak orang lain.</p><div class="daily-source">RUANG RENUNGAN <span>Jadikan kebaikan satu kebiasaan.</span></div></article>
+      </div>
+    </section>
+
+    <section class="arena section-wrap" id="arena">
+      <div class="arena-heading"><div><div class="eyebrow dark-eyebrow">UJI KEFAHAMAN</div><h2>Sudah bersedia<br/>ke <em>Arena Ilmu?</em></h2></div><p>Ilmu bukan sekadar dibaca. Cuba jawab soalan ringkas dan lihat penerangannya.</p></div>
+      <div class="quiz-box" id="quizBox">
+        <div class="quiz-progress"><span>SOALAN <b id="questionNumber">01</b> / 03</span><span class="quiz-track"><i id="quizProgress"></i></span><span id="scoreLabel">0 MATA</span></div>
+        <div class="quiz-content"><div class="quiz-tag">AKHLAK &amp; ADAB</div><h3 id="questionText">Apakah maksud amanah dalam kehidupan seharian?</h3><div class="answers" id="answers"></div><div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div><button class="button button-dark" id="nextQuestion" disabled>Soalan seterusnya <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap"><div class="closing-mark">✦</div><div class="eyebrow dark-eyebrow">TERUSKAN PERJALANAN</div><h2>Jadikan ilmu<br/>sebahagian daripada <em>hidup.</em></h2><p>Teruskan meneroka, bertanya dan memperbaiki diri. Setiap langkah yang baik bermula dengan niat yang baik.</p><a class="button button-green" href="#jelajah">Jelajah ILMU+ <span>↗</span></a></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">إ</span><span>ILMU<span class="brand-plus">+</span><small>PORTAL ILMU ISLAM</small></span></a><div>Kenali Islam. Fahami Ilmu. Amalkan Dalam Kehidupan.</div><span>© <span id="year"></span> ILMU+. Dibina untuk perjalanan ilmu.</span></footer>
+  <script src="./app.js"></script>
+</body>
+</html>
