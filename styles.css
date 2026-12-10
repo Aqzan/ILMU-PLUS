@@ -72,3 +72,27 @@
 
 /* Ensure the native hidden attribute wins over component display rules. */
 [hidden]{display:none!important}
+
+
+/* Focused lesson reading view: hide the portal chrome while a lesson is open. */
+body.reading-mode{background:#f7f5ee}
+body.reading-mode .site-header,
+body.reading-mode .announcement,
+body.reading-mode .site-footer,
+body.reading-mode main>section:not(.learning){display:none!important}
+body.reading-mode .learning{padding:0!important;min-height:100vh}
+body.reading-mode .learning>.section-heading,
+body.reading-mode .learning>.learning-toolbar{display:none!important}
+body.reading-mode .lesson-reader{display:block!important;min-height:100vh;max-width:920px;margin:0 auto;padding:clamp(24px,6vw,76px);background:#f7f5ee;scroll-margin:0}
+body.reading-mode .reader-back{display:inline-flex;align-items:center;gap:8px;margin:0 0 38px;padding:12px 16px;border:1px solid #d8dfd4;border-radius:999px;background:#fffefa;font-size:12px}
+body.reading-mode .reader-meta{font-size:10px;letter-spacing:1.7px}
+body.reading-mode .lesson-reader>h3{font-size:clamp(34px,5vw,54px);line-height:1.12;margin:16px 0}
+body.reading-mode .reader-objective{font-size:15px;line-height:1.8;max-width:760px}
+body.reading-mode .reader-visual{border-radius:18px;margin:34px 0;padding:44px 24px}
+body.reading-mode .reader-body{max-width:760px;margin:0 auto}
+body.reading-mode .reader-section{padding:25px 0;border-bottom:1px solid #e1e3d9}
+body.reading-mode .reader-section h4{font-size:17px;color:#174b39;margin:0 0 12px}
+body.reading-mode .reader-section p{font-size:15px;line-height:1.95;color:#43564b;margin:0}
+body.reading-mode .reader-reference{max-width:760px;margin:30px auto;padding:24px;background:#eeefe5;border-radius:14px;line-height:1.8}
+body.reading-mode #completeLesson{display:block;margin:28px auto 0;min-width:min(100%,320px)}
+@media(max-width:600px){body.reading-mode .lesson-reader{padding:22px 18px 42px}body.reading-mode .reader-back{margin-bottom:28px}body.reading-mode .reader-section p{font-size:14px}}
